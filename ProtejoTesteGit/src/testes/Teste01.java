@@ -8,6 +8,8 @@ public class Teste01 {
 		System.out.println("Iniciando o projeto");
 		
 		System.out.println("criando branch 01");
+		
+		System.out.println("Branch 02");
 	}
 
 }
